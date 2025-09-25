@@ -1,2 +1,2 @@
 # Automative-project-with-sql-connector
-From connecting sql including data engineering, statistics to visualization.
+Automobile dataset project using SQL and Jupyter Notebook. Includes data extraction, data cleaning, skewness & kurtosis analysis, and visualization.
