@@ -42,11 +42,14 @@ The workflow includes importing data from SQL, performing data cleaning, statist
 ## 🚀 How to Run  
 
 ```bash
-# Clone repository
-git clone https://github.com/your-username/automobile-data-analysis.git
+# Clone the repository
+git clone https://github.com/DevikaYanamala/your-repo-name.git
 
-# Install dependencies
+# Go inside the project folder
+cd Automotive-project-with-sql-connector
+
+# Install required libraries
 pip install -r requirements.txt
 
-# Run Jupyter Notebook
+# Launch Jupyter Notebook
 jupyter notebook
