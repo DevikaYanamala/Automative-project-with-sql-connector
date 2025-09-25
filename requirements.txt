@@ -1,0 +1,7 @@
+mysql-connector-python
+pymysql
+sqlalchamy
+pandas
+numpy
+seaborn
+jupyter
